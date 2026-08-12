@@ -22,7 +22,7 @@ no shutdown
 !
 interface GigabitEthernet0/0/1
 description Connection to Ottawa HQ LAN Gateway
-ip address 192.268.20.1.255.255.255.0
+ip address 192.168.20.1.255.255.255.0
 no shutdown
 !
 ip route 0.0.0.0 0.0.0.0 100.1.1.1
